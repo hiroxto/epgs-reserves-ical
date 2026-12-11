@@ -12,6 +12,7 @@ dist/
 # deps
 node_modules/
 .wrangler
+.cloudflare/
 
 # env
 .env
